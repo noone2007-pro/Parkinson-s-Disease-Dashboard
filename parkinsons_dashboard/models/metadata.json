@@ -1,0 +1,86 @@
+{
+  "sklearn_version": "1.9.1",
+  "seed": 42,
+  "classification": {
+    "task": "Parkinson's Disease vs Healthy Control",
+    "features": [
+      "age_at_visit",
+      "SEX",
+      "EDUCYRS",
+      "BMI",
+      "moca",
+      "upsit",
+      "gds",
+      "stai",
+      "scopa",
+      "ess",
+      "rem",
+      "updrs1_score",
+      "updrs2_score",
+      "updrs3_score"
+    ],
+    "n_visits": 10762,
+    "n_people": 2020,
+    "n_train_visits": 8609,
+    "n_train_people": 1615,
+    "n_test_visits": 2153,
+    "n_test_people": 405,
+    "pd_share_test": 0.7928471899674873,
+    "baseline_accuracy": 0.7928471899674873,
+    "best_model": "Gradient Boosting",
+    "threshold_model": "Gradient Boosting",
+    "selection_metric": "ROC-AUC (5-fold StratifiedGroupKFold on training people)",
+    "test_auc_ci": [
+      0.9888736649431692,
+      0.9974482594338686
+    ],
+    "test_accuracy_ci": [
+      0.9610612674693451,
+      0.9841561243297587
+    ]
+  },
+  "regression": {
+    "task": "MDS-UPDRS III motor score",
+    "features": [
+      "age_at_visit",
+      "SEX",
+      "EDUCYRS",
+      "BMI",
+      "moca",
+      "upsit",
+      "gds",
+      "stai",
+      "scopa",
+      "ess",
+      "rem",
+      "updrs1_score",
+      "updrs2_score",
+      "cohort_parkinsons_disease",
+      "cohort_healthy_control",
+      "cohort_swedd",
+      "cohort_prodromal"
+    ],
+    "n_visits": 17275,
+    "n_people": 4912,
+    "n_train_people": 3929,
+    "n_test_people": 983,
+    "n_test_visits": 3498,
+    "baseline_rmse": 14.910741533332528,
+    "baseline_mae": 12.033149190530716,
+    "best_model": "Voting",
+    "selection_metric": "RMSE (5-fold GroupKFold on training people)",
+    "test_r2_ci": [
+      0.6652223802162811,
+      0.7268896391023618
+    ],
+    "test_mae_ci": [
+      5.2648543933938665,
+      6.03600446609871
+    ]
+  },
+  "voice_audit": {
+    "n_patients": 42,
+    "n_recordings": 5875,
+    "baseline_rmse": 10.699372551138886
+  }
+}

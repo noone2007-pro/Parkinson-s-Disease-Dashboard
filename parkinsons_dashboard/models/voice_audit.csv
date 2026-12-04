@@ -1,0 +1,13 @@
+feature_set,model,scheme,r2,rmse
+Voice features only,Ridge,Split by patient (honest),-0.12306866810687311,11.33865302208091
+Voice features only,Ridge,Random split (leaks),0.09554428000629456,10.17541110935237
+Voice features only,Hist Gradient Boosting,Split by patient (honest),-0.14045049955027156,11.426060775745988
+Voice features only,Hist Gradient Boosting,Random split (leaks),0.2782101075717388,9.089996331275985
+Voice features only,Random Forest,Split by patient (honest),-0.2248906969950486,11.841507052607561
+Voice features only,Random Forest,Random split (leaks),0.3758144137551862,8.453083864593566
+Voice + age + sex + time,Ridge,Split by patient (honest),-0.10790482754404218,11.261844780238016
+Voice + age + sex + time,Ridge,Random split (leaks),0.17057160197526933,9.744235246793423
+Voice + age + sex + time,Hist Gradient Boosting,Split by patient (honest),-0.43148194144045693,12.801216619931262
+Voice + age + sex + time,Hist Gradient Boosting,Random split (leaks),0.8234805372743832,4.495257852284222
+Voice + age + sex + time,Random Forest,Split by patient (honest),-0.7031651072263367,13.96325551968881
+Voice + age + sex + time,Random Forest,Random split (leaks),0.9677924325055126,1.9201593556397047
